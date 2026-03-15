@@ -1,0 +1,33 @@
+Design,Competitor,Their_Price_Rs,Our_Price_Rs,Price_Diff_Rs,Price_Diff_Pct,We_Are
+Leheriya,RajwadaFashions,1632.56,1598.09,-34.47,-2.2,Cheaper
+Leheriya,EthnicHub,1472.67,1598.09,125.42,7.8,More Expensive
+Leheriya,Meesho Seller A,1729.64,1598.09,-131.55,-8.2,Cheaper
+Leheriya,Meesho Seller B,1585.16,1598.09,12.93,0.8,More Expensive
+Bandhani,RajwadaFashions,1781.61,1563.41,-218.2,-14.0,Cheaper
+Bandhani,EthnicHub,1379.69,1563.41,183.72,11.8,More Expensive
+Bandhani,Meesho Seller A,1614.43,1563.41,-51.02,-3.3,Cheaper
+Bandhani,Meesho Seller B,1767.32,1563.41,-203.91,-13.0,Cheaper
+Gota Patti,RajwadaFashions,1785.54,1554.23,-231.31,-14.9,Cheaper
+Gota Patti,EthnicHub,1536.7,1554.23,17.53,1.1,More Expensive
+Gota Patti,Meesho Seller A,1724.21,1554.23,-169.98,-10.9,Cheaper
+Gota Patti,Meesho Seller B,1846.42,1554.23,-292.19,-18.8,Cheaper
+Mirror Work,RajwadaFashions,1718.3,1609.39,-108.92,-6.8,Cheaper
+Mirror Work,EthnicHub,1825.14,1609.39,-215.75,-13.4,Cheaper
+Mirror Work,Meesho Seller A,1691.17,1609.39,-81.78,-5.1,Cheaper
+Mirror Work,Meesho Seller B,1813.1,1609.39,-203.71,-12.7,Cheaper
+Phulkari,RajwadaFashions,1847.65,1566.81,-280.84,-17.9,Cheaper
+Phulkari,EthnicHub,1721.94,1566.81,-155.13,-9.9,Cheaper
+Phulkari,Meesho Seller A,1416.47,1566.81,150.34,9.6,More Expensive
+Phulkari,Meesho Seller B,1376.71,1566.81,190.1,12.1,More Expensive
+Block Print,RajwadaFashions,1793.56,1581.3,-212.26,-13.4,Cheaper
+Block Print,EthnicHub,1487.1,1581.3,94.2,6.0,More Expensive
+Block Print,Meesho Seller A,1828.52,1581.3,-247.22,-15.6,Cheaper
+Block Print,Meesho Seller B,1452.67,1581.3,128.63,8.1,More Expensive
+Zari Border,RajwadaFashions,1809.5,1548.08,-261.42,-16.9,Cheaper
+Zari Border,EthnicHub,1752.16,1548.08,-204.08,-13.2,Cheaper
+Zari Border,Meesho Seller A,1793.37,1548.08,-245.28,-15.8,Cheaper
+Zari Border,Meesho Seller B,1441.96,1548.08,106.12,6.9,More Expensive
+Kantha Embroidery,RajwadaFashions,1773.5,1532.2,-241.3,-15.7,Cheaper
+Kantha Embroidery,EthnicHub,1617.46,1532.2,-85.26,-5.6,Cheaper
+Kantha Embroidery,Meesho Seller A,1347.42,1532.2,184.78,12.1,More Expensive
+Kantha Embroidery,Meesho Seller B,1801.66,1532.2,-269.46,-17.6,Cheaper

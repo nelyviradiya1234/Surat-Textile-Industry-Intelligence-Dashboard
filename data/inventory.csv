@@ -1,0 +1,41 @@
+Design,Fabric_Type,Total_Produced,Total_Sold,In_Stock,Reorder_Point,Stock_Status,Cost_Per_Unit,Inventory_Value_Rs
+Leheriya,Pure Cotton,1239,1036,203,185,OK,584.0,118552.0
+Leheriya,Silk Blend,1609,1371,238,241,Low Stock,1096.0,260848.0
+Leheriya,Georgette,1603,1400,203,240,Low Stock,776.0,157528.0
+Leheriya,Chanderi,1145,1049,96,171,Low Stock,904.0,86784.0
+Leheriya,Net,1319,1112,207,197,OK,680.0,140760.0
+Bandhani,Pure Cotton,1494,1362,132,224,Low Stock,584.0,77088.0
+Bandhani,Silk Blend,1210,1103,107,181,Low Stock,1096.0,117272.0
+Bandhani,Georgette,1024,929,95,153,Low Stock,776.0,73720.0
+Bandhani,Chanderi,1211,1146,65,181,Low Stock,904.0,58760.0
+Bandhani,Net,1383,1306,77,207,Low Stock,680.0,52360.0
+Gota Patti,Pure Cotton,1932,1723,209,289,Low Stock,584.0,122056.0
+Gota Patti,Silk Blend,2193,1855,338,328,OK,1096.0,370448.0
+Gota Patti,Georgette,2822,2369,453,423,OK,776.0,351528.0
+Gota Patti,Chanderi,2318,1988,330,347,Low Stock,904.0,298320.0
+Gota Patti,Net,1999,1800,199,299,Low Stock,680.0,135320.0
+Mirror Work,Pure Cotton,1301,1187,114,195,Low Stock,584.0,66576.0
+Mirror Work,Silk Blend,1654,1529,125,248,Low Stock,1096.0,137000.0
+Mirror Work,Georgette,1420,1256,164,213,Low Stock,776.0,127264.0
+Mirror Work,Chanderi,1520,1355,165,228,Low Stock,904.0,149160.0
+Mirror Work,Net,1311,1171,140,196,Low Stock,680.0,95200.0
+Phulkari,Pure Cotton,983,896,87,147,Low Stock,584.0,50808.0
+Phulkari,Silk Blend,1180,1038,142,177,Low Stock,1096.0,155632.0
+Phulkari,Georgette,1230,1078,152,184,Low Stock,776.0,117952.0
+Phulkari,Chanderi,1291,1093,198,193,OK,904.0,178992.0
+Phulkari,Net,1137,977,160,170,Low Stock,680.0,108800.0
+Block Print,Pure Cotton,1333,1213,120,199,Low Stock,584.0,70080.0
+Block Print,Silk Blend,1351,1221,130,202,Low Stock,1096.0,142480.0
+Block Print,Georgette,1349,1243,106,202,Low Stock,776.0,82256.0
+Block Print,Chanderi,1364,1269,95,204,Low Stock,904.0,85880.0
+Block Print,Net,1348,1265,83,202,Low Stock,680.0,56440.0
+Zari Border,Pure Cotton,1691,1603,88,253,Low Stock,584.0,51392.0
+Zari Border,Silk Blend,2072,1863,209,310,Low Stock,1096.0,229064.0
+Zari Border,Georgette,2209,1851,358,331,OK,776.0,277808.0
+Zari Border,Chanderi,2117,1873,244,317,Low Stock,904.0,220576.0
+Zari Border,Net,2307,1987,320,346,Low Stock,680.0,217600.0
+Kantha Embroidery,Pure Cotton,1809,1631,178,271,Low Stock,584.0,103952.0
+Kantha Embroidery,Silk Blend,1464,1322,142,219,Low Stock,1096.0,155632.0
+Kantha Embroidery,Georgette,1219,1141,78,182,Low Stock,776.0,60528.0
+Kantha Embroidery,Chanderi,1643,1501,142,246,Low Stock,904.0,128368.0
+Kantha Embroidery,Net,1827,1537,290,274,OK,680.0,197200.0

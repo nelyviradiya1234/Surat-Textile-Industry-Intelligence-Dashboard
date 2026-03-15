@@ -1,0 +1,181 @@
+Month,Date,Fabric_Type,Metres_Bought,Cost_Per_Metre_Rs,Total_Cost_Rs,Supplier
+January 2022,2022-01-01,Pure Cotton,101,113.55,11468.64,Local Weaver
+January 2022,2022-01-01,Silk Blend,136,283.73,38587.16,Ahmedabad Supplier
+January 2022,2022-01-01,Georgette,117,195.97,22928.42,Ahmedabad Supplier
+January 2022,2022-01-01,Chanderi,227,213.95,48565.95,Ahmedabad Supplier
+January 2022,2022-01-01,Net,146,152.88,22320.71,Mumbai Wholesale
+February 2022,2022-02-01,Pure Cotton,187,115.71,21638.66,Local Weaver
+February 2022,2022-02-01,Silk Blend,205,266.2,54571.11,Local Weaver
+February 2022,2022-02-01,Georgette,169,178.96,30243.79,Mumbai Wholesale
+February 2022,2022-02-01,Chanderi,193,198.11,38235.57,Ahmedabad Supplier
+February 2022,2022-02-01,Net,280,155.46,43527.7,Ahmedabad Supplier
+March 2022,2022-03-01,Pure Cotton,139,131.21,18237.98,Surat Market
+March 2022,2022-03-01,Silk Blend,123,257.33,31651.03,Ahmedabad Supplier
+March 2022,2022-03-01,Georgette,275,191.41,52638.52,Surat Market
+March 2022,2022-03-01,Chanderi,151,203.63,30748.18,Ahmedabad Supplier
+March 2022,2022-03-01,Net,147,143.39,21078.35,Ahmedabad Supplier
+April 2022,2022-04-01,Pure Cotton,79,126.73,10011.79,Surat Market
+April 2022,2022-04-01,Silk Blend,217,261.89,56829.05,Local Weaver
+April 2022,2022-04-01,Georgette,157,193.37,30358.63,Ahmedabad Supplier
+April 2022,2022-04-01,Chanderi,153,229.09,35051.48,Mumbai Wholesale
+April 2022,2022-04-01,Net,274,153.72,42118.29,Mumbai Wholesale
+May 2022,2022-05-01,Pure Cotton,109,109.1,11891.37,Surat Market
+May 2022,2022-05-01,Silk Blend,105,267.28,28064.74,Mumbai Wholesale
+May 2022,2022-05-01,Georgette,225,195.05,43886.58,Local Weaver
+May 2022,2022-05-01,Chanderi,268,199.15,53371.99,Mumbai Wholesale
+May 2022,2022-05-01,Net,147,156.61,23021.74,Mumbai Wholesale
+June 2022,2022-06-01,Pure Cotton,110,116.13,12774.75,Local Weaver
+June 2022,2022-06-01,Silk Blend,234,304.94,71355.91,Local Weaver
+June 2022,2022-06-01,Georgette,161,188.88,30410.06,Mumbai Wholesale
+June 2022,2022-06-01,Chanderi,108,202.3,21848.87,Ahmedabad Supplier
+June 2022,2022-06-01,Net,287,135.33,38841.12,Surat Market
+July 2022,2022-07-01,Pure Cotton,128,114.89,14705.33,Local Weaver
+July 2022,2022-07-01,Silk Blend,266,290.49,77269.83,Surat Market
+July 2022,2022-07-01,Georgette,60,176.4,10583.98,Surat Market
+July 2022,2022-07-01,Chanderi,234,240.08,56178.63,Mumbai Wholesale
+July 2022,2022-07-01,Net,203,156.04,31675.88,Mumbai Wholesale
+August 2022,2022-08-01,Pure Cotton,277,129.02,35739.24,Ahmedabad Supplier
+August 2022,2022-08-01,Silk Blend,51,303.37,15471.66,Local Weaver
+August 2022,2022-08-01,Georgette,292,180.08,52583.7,Ahmedabad Supplier
+August 2022,2022-08-01,Chanderi,113,198.39,22417.71,Surat Market
+August 2022,2022-08-01,Net,70,157.39,11017.08,Mumbai Wholesale
+September 2022,2022-09-01,Pure Cotton,266,126.26,33585.96,Mumbai Wholesale
+September 2022,2022-09-01,Silk Blend,72,277.34,19968.6,Local Weaver
+September 2022,2022-09-01,Georgette,101,184.56,18640.17,Ahmedabad Supplier
+September 2022,2022-09-01,Chanderi,185,225.34,41687.41,Mumbai Wholesale
+September 2022,2022-09-01,Net,172,156.37,26895.04,Surat Market
+October 2022,2022-10-01,Pure Cotton,214,111.45,23850.87,Local Weaver
+October 2022,2022-10-01,Silk Blend,155,290.28,44993.95,Ahmedabad Supplier
+October 2022,2022-10-01,Georgette,189,181.47,34297.72,Mumbai Wholesale
+October 2022,2022-10-01,Chanderi,160,234.81,37570.38,Surat Market
+October 2022,2022-10-01,Net,197,144.37,28440.14,Local Weaver
+November 2022,2022-11-01,Pure Cotton,110,112.11,12331.7,Surat Market
+November 2022,2022-11-01,Silk Blend,277,276.13,76487.37,Surat Market
+November 2022,2022-11-01,Georgette,66,167.72,11069.34,Mumbai Wholesale
+November 2022,2022-11-01,Chanderi,296,207.34,61373.84,Surat Market
+November 2022,2022-11-01,Net,53,157.32,8337.82,Ahmedabad Supplier
+December 2022,2022-12-01,Pure Cotton,94,124.44,11697.51,Local Weaver
+December 2022,2022-12-01,Silk Blend,232,267.11,61968.95,Ahmedabad Supplier
+December 2022,2022-12-01,Georgette,231,176.74,40826.86,Surat Market
+December 2022,2022-12-01,Chanderi,145,215.24,31210.15,Surat Market
+December 2022,2022-12-01,Net,184,153.66,28272.87,Surat Market
+January 2023,2023-01-01,Pure Cotton,226,124.12,28052.22,Local Weaver
+January 2023,2023-01-01,Silk Blend,223,277.14,61801.5,Surat Market
+January 2023,2023-01-01,Georgette,189,188.98,35717.75,Ahmedabad Supplier
+January 2023,2023-01-01,Chanderi,253,211.44,53495.57,Ahmedabad Supplier
+January 2023,2023-01-01,Net,125,158.06,19757.5,Local Weaver
+February 2023,2023-02-01,Pure Cotton,194,130.14,25247.39,Mumbai Wholesale
+February 2023,2023-02-01,Silk Blend,82,281.78,23106.24,Local Weaver
+February 2023,2023-02-01,Georgette,223,194.41,43352.98,Local Weaver
+February 2023,2023-02-01,Chanderi,223,241.05,53754.27,Surat Market
+February 2023,2023-02-01,Net,200,142.6,28520.73,Local Weaver
+March 2023,2023-03-01,Pure Cotton,92,123.85,11394.38,Local Weaver
+March 2023,2023-03-01,Silk Blend,247,271.7,67110.33,Surat Market
+March 2023,2023-03-01,Georgette,241,196.5,47356.2,Surat Market
+March 2023,2023-03-01,Chanderi,86,212.43,18269.32,Local Weaver
+March 2023,2023-03-01,Net,290,156.66,45430.64,Surat Market
+April 2023,2023-04-01,Pure Cotton,83,110.71,9189.12,Mumbai Wholesale
+April 2023,2023-04-01,Silk Blend,257,294.74,75748.72,Surat Market
+April 2023,2023-04-01,Georgette,282,174.54,49219.02,Mumbai Wholesale
+April 2023,2023-04-01,Chanderi,279,237.02,66129.93,Ahmedabad Supplier
+April 2023,2023-04-01,Net,112,140.08,15688.52,Ahmedabad Supplier
+May 2023,2023-05-01,Pure Cotton,243,116.74,28366.71,Mumbai Wholesale
+May 2023,2023-05-01,Silk Blend,157,279.63,43901.69,Ahmedabad Supplier
+May 2023,2023-05-01,Georgette,75,193.73,14529.47,Ahmedabad Supplier
+May 2023,2023-05-01,Chanderi,272,208.37,56677.67,Mumbai Wholesale
+May 2023,2023-05-01,Net,221,163.0,36023.49,Local Weaver
+June 2023,2023-06-01,Pure Cotton,159,125.62,19973.24,Mumbai Wholesale
+June 2023,2023-06-01,Silk Blend,207,259.84,53787.64,Mumbai Wholesale
+June 2023,2023-06-01,Georgette,240,194.56,46694.75,Surat Market
+June 2023,2023-06-01,Chanderi,125,200.95,25118.99,Surat Market
+June 2023,2023-06-01,Net,147,150.03,22054.2,Surat Market
+July 2023,2023-07-01,Pure Cotton,194,118.6,23007.53,Ahmedabad Supplier
+July 2023,2023-07-01,Silk Blend,131,268.78,35210.3,Local Weaver
+July 2023,2023-07-01,Georgette,125,167.75,20969.14,Local Weaver
+July 2023,2023-07-01,Chanderi,246,222.17,54655.03,Mumbai Wholesale
+July 2023,2023-07-01,Net,82,162.63,13335.69,Ahmedabad Supplier
+August 2023,2023-08-01,Pure Cotton,61,122.43,7468.2,Local Weaver
+August 2023,2023-08-01,Silk Blend,130,272.0,35360.19,Mumbai Wholesale
+August 2023,2023-08-01,Georgette,62,187.63,11633.11,Ahmedabad Supplier
+August 2023,2023-08-01,Chanderi,165,241.91,39915.11,Surat Market
+August 2023,2023-08-01,Net,138,153.21,21143.36,Mumbai Wholesale
+September 2023,2023-09-01,Pure Cotton,290,122.18,35433.28,Surat Market
+September 2023,2023-09-01,Silk Blend,283,255.24,72233.76,Local Weaver
+September 2023,2023-09-01,Georgette,255,197.33,50318.12,Surat Market
+September 2023,2023-09-01,Chanderi,86,207.17,17816.39,Surat Market
+September 2023,2023-09-01,Net,261,136.71,35681.69,Mumbai Wholesale
+October 2023,2023-10-01,Pure Cotton,234,119.48,27957.78,Local Weaver
+October 2023,2023-10-01,Silk Blend,232,281.41,65287.57,Local Weaver
+October 2023,2023-10-01,Georgette,80,164.55,13163.67,Mumbai Wholesale
+October 2023,2023-10-01,Chanderi,85,228.84,19451.8,Ahmedabad Supplier
+October 2023,2023-10-01,Net,68,157.19,10688.97,Mumbai Wholesale
+November 2023,2023-11-01,Pure Cotton,159,126.4,20097.99,Surat Market
+November 2023,2023-11-01,Silk Blend,67,301.77,20218.53,Ahmedabad Supplier
+November 2023,2023-11-01,Georgette,237,182.69,43298.43,Ahmedabad Supplier
+November 2023,2023-11-01,Chanderi,187,227.56,42554.19,Local Weaver
+November 2023,2023-11-01,Net,247,144.67,35734.31,Surat Market
+December 2023,2023-12-01,Pure Cotton,150,117.9,17684.53,Local Weaver
+December 2023,2023-12-01,Silk Blend,53,298.86,15839.45,Ahmedabad Supplier
+December 2023,2023-12-01,Georgette,107,185.22,19818.25,Surat Market
+December 2023,2023-12-01,Chanderi,254,225.36,57240.92,Local Weaver
+December 2023,2023-12-01,Net,141,136.06,19184.33,Surat Market
+January 2024,2024-01-01,Pure Cotton,227,131.94,29950.52,Ahmedabad Supplier
+January 2024,2024-01-01,Silk Blend,130,253.42,32944.26,Mumbai Wholesale
+January 2024,2024-01-01,Georgette,205,164.6,33743.44,Mumbai Wholesale
+January 2024,2024-01-01,Chanderi,183,221.69,40570.1,Ahmedabad Supplier
+January 2024,2024-01-01,Net,89,146.99,13082.46,Mumbai Wholesale
+February 2024,2024-02-01,Pure Cotton,164,119.56,19607.82,Mumbai Wholesale
+February 2024,2024-02-01,Silk Blend,184,269.65,49615.09,Mumbai Wholesale
+February 2024,2024-02-01,Georgette,243,190.9,46388.91,Surat Market
+February 2024,2024-02-01,Chanderi,270,221.75,59871.24,Surat Market
+February 2024,2024-02-01,Net,105,158.92,16686.85,Local Weaver
+March 2024,2024-03-01,Pure Cotton,100,128.28,12827.68,Local Weaver
+March 2024,2024-03-01,Silk Blend,183,303.75,55585.82,Local Weaver
+March 2024,2024-03-01,Georgette,175,166.15,29076.0,Surat Market
+March 2024,2024-03-01,Chanderi,211,213.11,44966.19,Surat Market
+March 2024,2024-03-01,Net,198,150.78,29855.33,Surat Market
+April 2024,2024-04-01,Pure Cotton,205,120.23,24647.98,Surat Market
+April 2024,2024-04-01,Silk Blend,125,263.78,32972.26,Local Weaver
+April 2024,2024-04-01,Georgette,246,187.38,46094.91,Local Weaver
+April 2024,2024-04-01,Chanderi,284,205.55,58376.34,Mumbai Wholesale
+April 2024,2024-04-01,Net,163,141.79,23111.22,Surat Market
+May 2024,2024-05-01,Pure Cotton,173,112.96,19542.18,Surat Market
+May 2024,2024-05-01,Silk Blend,296,268.53,79483.6,Mumbai Wholesale
+May 2024,2024-05-01,Georgette,76,192.29,14614.18,Surat Market
+May 2024,2024-05-01,Chanderi,60,200.99,12059.6,Local Weaver
+May 2024,2024-05-01,Net,216,153.6,33178.21,Mumbai Wholesale
+June 2024,2024-06-01,Pure Cotton,104,116.42,12107.61,Mumbai Wholesale
+June 2024,2024-06-01,Silk Blend,75,270.85,20314.01,Local Weaver
+June 2024,2024-06-01,Georgette,200,166.65,33329.6,Local Weaver
+June 2024,2024-06-01,Chanderi,168,204.46,34349.1,Surat Market
+June 2024,2024-06-01,Net,287,136.06,39049.9,Mumbai Wholesale
+July 2024,2024-07-01,Pure Cotton,261,130.99,34188.95,Local Weaver
+July 2024,2024-07-01,Silk Blend,134,305.03,40874.49,Mumbai Wholesale
+July 2024,2024-07-01,Georgette,154,188.79,29073.66,Surat Market
+July 2024,2024-07-01,Chanderi,109,213.6,23282.03,Mumbai Wholesale
+July 2024,2024-07-01,Net,231,150.97,34874.73,Local Weaver
+August 2024,2024-08-01,Pure Cotton,214,115.07,24625.58,Local Weaver
+August 2024,2024-08-01,Silk Blend,221,304.16,67218.93,Surat Market
+August 2024,2024-08-01,Georgette,93,173.7,16154.08,Surat Market
+August 2024,2024-08-01,Chanderi,127,215.4,27355.57,Mumbai Wholesale
+August 2024,2024-08-01,Net,232,141.31,32784.65,Ahmedabad Supplier
+September 2024,2024-09-01,Pure Cotton,104,115.47,12009.22,Ahmedabad Supplier
+September 2024,2024-09-01,Silk Blend,292,302.17,88233.54,Mumbai Wholesale
+September 2024,2024-09-01,Georgette,173,194.21,33598.38,Local Weaver
+September 2024,2024-09-01,Chanderi,76,204.36,15531.34,Surat Market
+September 2024,2024-09-01,Net,158,141.59,22370.99,Surat Market
+October 2024,2024-10-01,Pure Cotton,140,126.35,17689.48,Surat Market
+October 2024,2024-10-01,Silk Blend,137,296.0,40551.38,Ahmedabad Supplier
+October 2024,2024-10-01,Georgette,221,190.97,42203.97,Surat Market
+October 2024,2024-10-01,Chanderi,93,203.34,18910.5,Ahmedabad Supplier
+October 2024,2024-10-01,Net,252,163.36,41166.43,Ahmedabad Supplier
+November 2024,2024-11-01,Pure Cotton,215,120.37,25879.41,Surat Market
+November 2024,2024-11-01,Silk Blend,258,277.62,71625.02,Mumbai Wholesale
+November 2024,2024-11-01,Georgette,143,177.21,25340.94,Surat Market
+November 2024,2024-11-01,Chanderi,51,230.77,11769.46,Local Weaver
+November 2024,2024-11-01,Net,52,152.15,7911.72,Local Weaver
+December 2024,2024-12-01,Pure Cotton,52,117.19,6093.73,Ahmedabad Supplier
+December 2024,2024-12-01,Silk Blend,280,291.8,81704.44,Local Weaver
+December 2024,2024-12-01,Georgette,96,174.0,16704.06,Local Weaver
+December 2024,2024-12-01,Chanderi,151,241.51,36467.7,Mumbai Wholesale
+December 2024,2024-12-01,Net,178,161.68,28779.37,Ahmedabad Supplier
